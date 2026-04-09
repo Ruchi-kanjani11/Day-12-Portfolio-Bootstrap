@@ -1,0 +1,11 @@
+.header-background{
+    background-image: url('https://preview.colorlib.com/theme/allfood/assets/img/hero/h1_hero.png');
+    background-size: cover;
+    height: 100vh;
+}
+.hero-background{
+    background-image: url('https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg01.png');
+    background-size: cover;
+    height: 60vh;
+    
+}
